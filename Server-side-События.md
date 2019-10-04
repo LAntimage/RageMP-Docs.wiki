@@ -1,5 +1,5 @@
 ***
-# Player
+# (Client) Player
 
 ## Событие PlayerConnected
 ### Описание
